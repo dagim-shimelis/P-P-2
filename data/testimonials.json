@@ -2,24 +2,28 @@
     {
         "title": "CEO at Lunaria",
         "name": "Adam Duchemann",
+        "image": "/images/testimonials/adam-duchemann.webp",
         "testimony": "\"I had the pleasure of working with Dagim for two years, and he was honestly one of the best frontend developers on our team. What stood out most was his taste and attention to detail, he just had an eye for getting things right that you don't see often. But beyond the skill, he was patient, dedicated, and genuinely great to build things with. Our team and products were better because he was on it.\"",
         "linkedin_link": "https://www.linkedin.com/in/adam-duchemann/"
     },
     {
         "title": "CTO & Co-founder at Minab IT Solutions",
         "name": "Michael Sahlu",
+        "image": "/images/testimonials/michael-sahlu.webp",
         "testimony": "\"Dagim is a meticulous frontend developer who excels in delivering clean, organized work with great attention to detail. his passion for perfection shines through in every project he undertakes. I would highly recommend Dagim for any open source or front end development.\"",
         "linkedin_link": "https://www.linkedin.com/in/michael-sahlu/"
     },
     {
         "title": "CEO at Sabi",
         "name": "Abdulaziz Yesuf",
+        "image": "/images/testimonials/abdulaziz-yesuf.webp",
         "testimony": "\"Working with Dagim on our recent project was a remarkable experience. He quickly translated our designs into a functional and visually appealing web application. His code was not only delivered promptly but was also of exceptional quality, showcasing his thorough understanding of frontend development. Dagim’s proactive communication and attention to detail ensured a seamless development process. He is truly an asset to any team, blending speed and precision masterfully.\"",
         "linkedin_link": "https://www.linkedin.com/in/abdulaziz-yesuf-74a664178/"
     },
     {
         "title": "CEO at 2K Grand",
         "name": "Kebek Chala",
+        "image": "/images/testimonials/kebek-chala.webp",
         "testimony": "\"Dagim has a great eye for design and consistently create beautiful, responsive websites. His attention to detail and problem-solving skills are impressive, and he always go the extra mile to ensure everything is perfect. Dagim is a talented front-end developer who brings creativity and expertise to every project.\"",
         "linkedin_link": "https://www.linkedin.com/in/kebek-chala/"
     }
