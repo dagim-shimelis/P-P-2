@@ -59,12 +59,16 @@
     const next = document.querySelector('[aria-label="Next testimonial"]');
     if (next) {
         const original = document.querySelector('blockquote').textContent;
+        const originalImage = document.querySelector('.testimonial-portrait img').currentSrc;
+        check(document.querySelector('.testimonial-portrait img').complete && document.querySelector('.testimonial-portrait img').naturalWidth > 0, 'Testimonial portrait loads');
         next.click();
         await settle();
         check(document.querySelector('blockquote').textContent !== original, 'Next testimonial changes the quote');
+        check(document.querySelector('.testimonial-portrait img').currentSrc !== originalImage, 'Next testimonial changes the portrait');
         document.querySelector('[aria-label="Previous testimonial"]').click();
         await settle();
         check(document.querySelector('blockquote').textContent === original, 'Previous testimonial restores the quote');
+        check(document.querySelector('.testimonial-portrait img').currentSrc === originalImage, 'Previous testimonial restores the portrait');
     }
     const filters = [...document.querySelectorAll('.archive-filters button')];
     if (filters.length) {
