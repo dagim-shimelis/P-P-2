@@ -6,9 +6,9 @@ pnpm dev
 pnpm build
 ```
 
-Development uses `.nuxt`; production builds use `.nuxt-production` so build checks
-can run without corrupting the active preview. Keep only one `pnpm dev` process
-per worktree. Do not delete or regenerate `.nuxt` while that server is running.
+Nuxt development and production builds both generate `.nuxt`, as required by the
+root TypeScript configuration. Keep only one `pnpm dev` process per worktree and
+run production build checks in a separate worktree when the dev server is active.
 
 Sentry: set `NUXT_PUBLIC_SENTRY_DSN` in `.env` and your hosting provider. With a
 DSN configured, the Nuxt SDK reports browser and server errors. Confirm delivery
